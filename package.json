@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^2.4.5",
+    "tesseract.js": "^5.1.1"
+  },
+  "description": "Fake News Detector \u2014 local version. Made by Aliii & Rocky Bhai",
+  "main": "server.js",
+  "name": "fake-news-detector-local",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.8.1"
+}
